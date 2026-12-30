@@ -1,0 +1,1 @@
+{"name":"archipelago-crypto-steady-week","private":true,"type":"module","scripts":{"test":"node --test strategy.test.mjs"}}
